@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: cyclopts
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/cyclopts-${{ version }}.tar.gz
-  sha256: 616becab116d5796c3a75b87b325927e3901ad5a5fdb764a307056a13ec27b90
+  sha256: 794f385ecd8f2b7194fd28eef6c2e8871e474e37e2b176fbe14dffc598062716
 
 build:
   number: 0
